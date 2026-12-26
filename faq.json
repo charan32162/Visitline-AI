@@ -1,0 +1,6 @@
+[
+ {"id":"F01","questions":["what is the inspection fee","how much is the inspection fee","what is the visit charge","जाँच शुल्क कितना है","जांच शुल्क कितना है"],"en":"The inspection fee is ₹299. Parts and repair labour are separate.","hi":"जाँच शुल्क ₹299 है। पुर्जों और मरम्मत की मज़दूरी अलग हैं।"},
+ {"id":"F02","questions":["what are the time slots","when are visits available","समय क्या है"],"en":"Visit windows are 9–11 am, 11 am–1 pm, 2–4 pm and 4–6 pm IST.","hi":"समय सुबह 9–11, 11–1, दोपहर 2–4 और शाम 4–6 बजे है।"},
+ {"id":"F03","questions":["can i pay by upi","how can i pay","क्या मैं यूपीआई से भुगतान कर सकता हूँ"],"en":"We accept UPI and cash after the visit.","hi":"आप विज़िट के बाद यूपीआई या नकद भुगतान कर सकते हैं।"},
+ {"id":"P01","questions":["how much is a filter","what is the filter price","फिल्टर का दाम क्या है"],"en":"A standard replacement filter costs ₹450 before labour.","hi":"साधारण फिल्टर की कीमत ₹450 है। मज़दूरी अलग है।"}
+]

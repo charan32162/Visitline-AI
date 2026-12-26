@@ -1,0 +1,543 @@
+{
+  "records": [
+    {
+      "call": {
+        "id": 1,
+        "name": "Ravi",
+        "tech": "Noor",
+        "hour": 9,
+        "key": "7",
+        "reply": "",
+        "question": ""
+      },
+      "live": false,
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "7",
+        "That key is invalid. Your visit has not been changed.",
+        "Unrecognized key. A person will verify the booking."
+      ],
+      "decision": {
+        "status": "wrong_key",
+        "reason": "Unrecognized key. A person will verify the booking.",
+        "human": true,
+        "opt_out": false,
+        "urgent": false
+      },
+      "ticket": {
+        "state": "open",
+        "priority": "normal",
+        "allow_phone": true,
+        "reason": "Unrecognized key. A person will verify the booking."
+      }
+    },
+    {
+      "call": {
+        "id": 2,
+        "name": "Mina",
+        "tech": "Dev",
+        "hour": 9,
+        "key": null,
+        "reply": "",
+        "question": ""
+      },
+      "live": false,
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "[no answer]",
+        "No answer recorded.",
+        "No answer. Hold the visit for review."
+      ],
+      "decision": {
+        "status": "no_answer",
+        "reason": "No answer. Hold the visit for review.",
+        "human": true,
+        "opt_out": false,
+        "urgent": false
+      },
+      "ticket": {
+        "state": "open",
+        "priority": "normal",
+        "allow_phone": true,
+        "reason": "No answer. Hold the visit for review."
+      }
+    },
+    {
+      "call": {
+        "id": 3,
+        "name": "Neha",
+        "tech": "Asha",
+        "hour": 9,
+        "key": "1",
+        "reply": "Actually, I will not be home",
+        "question": ""
+      },
+      "live": false,
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thank you for confirming. Let's check your details.",
+        "What is the appliance problem, nearby landmark and preferred time?",
+        "Actually, I will not be home",
+        "Customer will be away. Release the slot and arrange a new date."
+      ],
+      "extracted": {
+        "problem": null,
+        "landmark": null,
+        "slot": null,
+        "urgent": false,
+        "unavailable": true,
+        "opt_out": false,
+        "unclear": false
+      },
+      "decision": {
+        "status": "away",
+        "reason": "Customer will be away. Release the slot and arrange a new date.",
+        "human": true,
+        "opt_out": false,
+        "urgent": false
+      },
+      "ticket": {
+        "state": "open",
+        "priority": "normal",
+        "allow_phone": true,
+        "reason": "Customer will be away. Release the slot and arrange a new date."
+      }
+    },
+    {
+      "call": {
+        "id": 4,
+        "name": "Kabir",
+        "tech": "Asha",
+        "hour": 11,
+        "key": "3",
+        "reply": "Come sometime after lunch, maybe",
+        "question": ""
+      },
+      "live": false,
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "3",
+        "Let's check another time for tomorrow.",
+        "What is the appliance problem, nearby landmark and preferred time?",
+        "Come sometime after lunch, maybe",
+        "Missing or vague details. Please clarify before dispatch."
+      ],
+      "extracted": {
+        "problem": null,
+        "landmark": null,
+        "slot": null,
+        "urgent": false,
+        "unavailable": false,
+        "opt_out": false,
+        "unclear": true
+      },
+      "decision": {
+        "status": "clarify",
+        "reason": "Missing or vague details. Please clarify before dispatch.",
+        "human": true,
+        "opt_out": false,
+        "urgent": false
+      },
+      "ticket": {
+        "state": "open",
+        "priority": "normal",
+        "allow_phone": true,
+        "reason": "Missing or vague details. Please clarify before dispatch."
+      }
+    },
+    {
+      "call": {
+        "id": 5,
+        "name": "Isha",
+        "tech": "Dev",
+        "hour": 11,
+        "key": "3",
+        "reply": "Washer leaks, near City Mall, 2 pm",
+        "question": ""
+      },
+      "live": false,
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "3",
+        "Let's check another time for tomorrow.",
+        "What is the appliance problem, nearby landmark and preferred time?",
+        "Washer leaks, near City Mall, 2 pm",
+        "All technicians are booked at 14:00. Keep the original slot on hold."
+      ],
+      "extracted": {
+        "problem": "Washer leaks",
+        "landmark": "near City Mall",
+        "slot": 14,
+        "urgent": false,
+        "unavailable": false,
+        "opt_out": false,
+        "unclear": false
+      },
+      "decision": {
+        "status": "full",
+        "reason": "All technicians are booked at 14:00. Keep the original slot on hold.",
+        "human": true,
+        "opt_out": false,
+        "urgent": false
+      },
+      "ticket": {
+        "state": "open",
+        "priority": "normal",
+        "allow_phone": true,
+        "reason": "All technicians are booked at 14:00. Keep the original slot on hold."
+      }
+    },
+    {
+      "call": {
+        "id": 6,
+        "name": "Arun",
+        "tech": "Noor",
+        "hour": 11,
+        "key": "1",
+        "reply": "Burning smell from fridge, near Lake Road, 11 am",
+        "question": ""
+      },
+      "live": false,
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thank you for confirming. Let's check your details.",
+        "What is the appliance problem, nearby landmark and preferred time?",
+        "Burning smell from fridge, near Lake Road, 11 am",
+        "Urgent report. A human must review this immediately."
+      ],
+      "extracted": {
+        "problem": "Burning smell from fridge",
+        "landmark": "near Lake Road",
+        "slot": 11,
+        "urgent": true,
+        "unavailable": false,
+        "opt_out": false,
+        "unclear": false
+      },
+      "decision": {
+        "status": "urgent",
+        "reason": "Urgent report. A human must review this immediately.",
+        "human": true,
+        "opt_out": false,
+        "urgent": true
+      },
+      "ticket": {
+        "state": "open",
+        "priority": "immediate",
+        "allow_phone": true,
+        "reason": "Urgent report. A human must review this immediately."
+      }
+    },
+    {
+      "call": {
+        "id": 7,
+        "name": "Sana",
+        "tech": "Asha",
+        "hour": 14,
+        "key": "1",
+        "reply": "AC leaks, near East Gate, 2 pm",
+        "question": "How much will the repair cost?"
+      },
+      "live": false,
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thank you for confirming. Let's check your details.",
+        "What is the appliance problem, nearby landmark and preferred time?",
+        "AC leaks, near East Gate, 2 pm",
+        "How much will the repair cost?",
+        "I don't have that answer. A team member will review your question.",
+        "No verified FAQ answer. The question needs human review."
+      ],
+      "extracted": {
+        "problem": "AC leaks",
+        "landmark": "near East Gate",
+        "slot": 14,
+        "urgent": false,
+        "unavailable": false,
+        "opt_out": false,
+        "unclear": false
+      },
+      "source": null,
+      "decision": {
+        "status": "unknown",
+        "reason": "No verified FAQ answer. The question needs human review.",
+        "human": true,
+        "opt_out": false,
+        "urgent": false
+      },
+      "ticket": {
+        "state": "open",
+        "priority": "normal",
+        "allow_phone": true,
+        "reason": "No verified FAQ answer. The question needs human review."
+      }
+    },
+    {
+      "call": {
+        "id": 8,
+        "name": "Kiran",
+        "tech": "Dev",
+        "hour": 14,
+        "key": "1",
+        "reply": "Do not call me again",
+        "question": ""
+      },
+      "live": false,
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thank you for confirming. Let's check your details.",
+        "What is the appliance problem, nearby landmark and preferred time?",
+        "Do not call me again",
+        "Future calls stopped. A person will review the booking without calling."
+      ],
+      "extracted": {
+        "problem": null,
+        "landmark": null,
+        "slot": null,
+        "urgent": false,
+        "unavailable": false,
+        "opt_out": true,
+        "unclear": false
+      },
+      "decision": {
+        "status": "do_not_call",
+        "reason": "Future calls stopped. A person will review the booking without calling.",
+        "human": true,
+        "opt_out": true,
+        "urgent": false
+      },
+      "ticket": {
+        "state": "open",
+        "priority": "normal",
+        "allow_phone": false,
+        "reason": "Future calls stopped. A person will review the booking without calling."
+      }
+    },
+    {
+      "call": {
+        "id": 9,
+        "name": "Leela",
+        "tech": "Dev",
+        "hour": 16,
+        "key": "2",
+        "reply": "",
+        "question": ""
+      },
+      "live": false,
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "2",
+        "Tomorrow’s visit is cancelled.",
+        "Cancellation accepted. The slot is released."
+      ],
+      "decision": {
+        "status": "cancelled",
+        "reason": "Cancellation accepted. The slot is released.",
+        "human": false,
+        "opt_out": false,
+        "urgent": false
+      }
+    },
+    {
+      "call": {
+        "id": 10,
+        "name": "Raj",
+        "tech": "Noor",
+        "hour": 14,
+        "key": "1",
+        "reply": "Fridge not cooling, near City Mall, 2 pm",
+        "question": "What is the inspection fee?"
+      },
+      "live": false,
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thank you for confirming. Let's check your details.",
+        "What is the appliance problem, nearby landmark and preferred time?",
+        "Fridge not cooling, near City Mall, 2 pm",
+        "What is the inspection fee?",
+        "The inspection fee is ₹299. Parts and repair labour are separate.",
+        "Details complete. Confirmed for 14:00 IST."
+      ],
+      "extracted": {
+        "problem": "Fridge not cooling",
+        "landmark": "near City Mall",
+        "slot": 14,
+        "urgent": false,
+        "unavailable": false,
+        "opt_out": false,
+        "unclear": false
+      },
+      "source": "F01",
+      "decision": {
+        "status": "confirmed",
+        "reason": "Details complete. Confirmed for 14:00 IST.",
+        "human": false,
+        "opt_out": false,
+        "urgent": false
+      }
+    }
+  ],
+  "board": [
+    {
+      "id": 1,
+      "tech": "Noor",
+      "hour": 9,
+      "status": "hold"
+    },
+    {
+      "id": 2,
+      "tech": "Dev",
+      "hour": 9,
+      "status": "hold"
+    },
+    {
+      "id": 4,
+      "tech": "Asha",
+      "hour": 11,
+      "status": "hold"
+    },
+    {
+      "id": 5,
+      "tech": "Dev",
+      "hour": 11,
+      "status": "hold"
+    },
+    {
+      "id": 6,
+      "tech": "Noor",
+      "hour": 11,
+      "status": "hold"
+    },
+    {
+      "id": 7,
+      "tech": "Asha",
+      "hour": 14,
+      "status": "hold"
+    },
+    {
+      "id": 8,
+      "tech": "Dev",
+      "hour": 14,
+      "status": "hold"
+    },
+    {
+      "id": 10,
+      "tech": "Noor",
+      "hour": 14,
+      "status": "ready"
+    },
+    {
+      "id": 11,
+      "tech": "Asha",
+      "hour": 9,
+      "status": "ready"
+    },
+    {
+      "id": 13,
+      "tech": "Dev",
+      "hour": 16,
+      "status": "ready"
+    }
+  ],
+  "waitlist": [
+    {
+      "id": 11,
+      "reason": "Anu accepted 09:00 in advance. First compatible in queue.",
+      "assigned": true
+    },
+    {
+      "id": 12,
+      "reason": "No compatible release left for Vijay.",
+      "assigned": false
+    },
+    {
+      "id": 13,
+      "reason": "Tara accepted 16:00 in advance. First compatible in queue.",
+      "assigned": true
+    },
+    {
+      "id": 14,
+      "reason": "No compatible release left for Jai.",
+      "assigned": false
+    }
+  ],
+  "day": "2026-12-27",
+  "mode": "GGUF",
+  "database": {
+    "run": "5a78897d-69fe-4709-a6aa-ce1a01b47c60",
+    "sql": [
+      [
+        "Asha",
+        9,
+        "Anu"
+      ],
+      [
+        "Dev",
+        16,
+        "Tara"
+      ],
+      [
+        "Noor",
+        14,
+        "Raj"
+      ]
+    ],
+    "mongo": {
+      "_id": "5a78897d-69fe-4709-a6aa-ce1a01b47c60:10",
+      "day": "2026-12-27",
+      "run": "5a78897d-69fe-4709-a6aa-ce1a01b47c60",
+      "call": {
+        "id": 10,
+        "key": "1",
+        "hour": 14,
+        "name": "Raj",
+        "tech": "Noor",
+        "reply": "Fridge not cooling, near City Mall, 2 pm",
+        "question": "What is the inspection fee?"
+      },
+      "live": false,
+      "source": "F01",
+      "decision": {
+        "human": false,
+        "reason": "Details complete. Confirmed for 14:00 IST.",
+        "status": "confirmed",
+        "urgent": false,
+        "opt_out": false
+      },
+      "extracted": {
+        "slot": 14,
+        "urgent": false,
+        "opt_out": false,
+        "problem": "Fridge not cooling",
+        "unclear": false,
+        "landmark": "near City Mall",
+        "unavailable": false
+      },
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thank you for confirming. Let's check your details.",
+        "What is the appliance problem, nearby landmark and preferred time?",
+        "Fridge not cooling, near City Mall, 2 pm",
+        "What is the inspection fee?",
+        "The inspection fee is ₹299. Parts and repair labour are separate.",
+        "Details complete. Confirmed for 14:00 IST."
+      ]
+    },
+    "human_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  }
+}

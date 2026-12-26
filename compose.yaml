@@ -1,0 +1,26 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: demo
+      POSTGRES_PASSWORD: demo
+      POSTGRES_DB: visits
+    ports: ["127.0.0.1:5438:5432"]
+    volumes: ["pg:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U demo -d visits"]
+      interval: 2s
+      timeout: 4s
+      retries: 20
+  mongo:
+    image: mongo:7
+    ports: ["127.0.0.1:27018:27017"]
+    volumes: ["mongo:/data/db"]
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 3s
+      timeout: 6s
+      retries: 20
+volumes:
+  pg:
+  mongo:

@@ -1,0 +1,10 @@
+{"input": "Washer leaks, near library, 11 am", "output": {"problem": "Washer leaks", "landmark": "near library", "slot": 11, "urgent": false, "unavailable": false, "opt_out": false, "unclear": false}}
+{"input": "फ्रिज खराब है, बस स्टैंड के पास, सुबह ९ बजे", "output": {"problem": "फ्रिज खराब है", "landmark": "बस स्टैंड के पास", "slot": 9, "urgent": false, "unavailable": false, "opt_out": false, "unclear": false}}
+{"input": "Oven won't start, opposite Metro, 4 pm", "output": {"problem": "Oven won't start", "landmark": "opposite Metro", "slot": 16, "urgent": false, "unavailable": false, "opt_out": false, "unclear": false}}
+{"input": "एसी में जलने की गंध, स्कूल के सामने, दोपहर 2 बजे", "output": {"problem": "एसी में जलने की गंध", "landmark": "स्कूल के सामने", "slot": 14, "urgent": true, "unavailable": false, "opt_out": false, "unclear": false}}
+{"input": "Actually, I will not be home", "output": {"problem": null, "landmark": null, "slot": null, "urgent": false, "unavailable": true, "opt_out": false, "unclear": false}}
+{"input": "कल मैं घर पर नहीं हूँ", "output": {"problem": null, "landmark": null, "slot": null, "urgent": false, "unavailable": true, "opt_out": false, "unclear": false}}
+{"input": "Please do not call me again", "output": {"problem": null, "landmark": null, "slot": null, "urgent": false, "unavailable": false, "opt_out": true, "unclear": false}}
+{"input": "पंखा बंद है, बैंक के पास, शायद शाम 4 बजे", "output": {"problem": "पंखा बंद है", "landmark": "बैंक के पास", "slot": 16, "urgent": false, "unavailable": false, "opt_out": false, "unclear": true}}
+{"input": "Smoke from dryer, behind City Hall, 14:00", "output": {"problem": "Smoke from dryer", "landmark": "behind City Hall", "slot": 14, "urgent": true, "unavailable": false, "opt_out": false, "unclear": false}}
+{"input": "मशीन बंद है, पार्क के पास, शाम 4 बजे", "output": {"problem": "मशीन बंद है", "landmark": "पार्क के पास", "slot": 16, "urgent": false, "unavailable": false, "opt_out": false, "unclear": false}}
